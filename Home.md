@@ -3,9 +3,13 @@ Let's build Enterprise-ready Hello World apps in NodeJS.
 
 ## Background
 
-As my development world has been moving to smaller and smaller applications, I've lamented how few frameworks come fully set up out of the box, and wished aloud for somebody to try something new.  From busy work to dangerously insecure defaults, this situation has troubled me for a long time and I've brought it up to colleagues more than a few times lately. 
+Most frameworks are configured for ease of developer onboarding. They have permissive defaults. Getting from there to production-ready takes a lot of work, and reading a lot of docs, which also tend to change from major version to major version.
 
-Recently I saw a [video from Kenny Bastani](https://www.youtube.com/watch?v=0C7J7hFv_pk) in which he described himself:
+At first, your web servers will log (ambiguously) to console. They won't collect any stats, they can't handle restarts. They don't in fact have any of a number of mission-critical concerns turned on, or in some cases even installed. And sometimes we miss one entirely, resulting in big problems and hard questions. 
+
+My development world has been moving to smaller and smaller applications. Probably yours has too. So now we aren't setting this up once per team, or even per project. We're setting these up a couple times a year, and with each one there's a bigger expectation that we get it right the first time.
+
+A while back, I saw a [video from Kenny Bastani](https://www.youtube.com/watch?v=0C7J7hFv_pk) in which he described himself:
 
     "I make highly scalable Hello World Apps for a Living"
     
@@ -13,11 +17,7 @@ And I said to nobody in particular, *"That's what I want to do!"*
 
 ## Why not just use a project template generator?
 
-Because the last two times I used a template generator they let me down as soon as the next version of my framework came out.
-
-Okay, story time.  So a couple years ago I took a little time off after a contract.  In addition to a much needed vacation, I planned to work on some project management tools for my favorite hobby (something some people do for a living).  
-
-I picked Ember, which has a project generator.  But I was spending two days every two weeks on my project, and my work time quickly started to look like this:  Spend one day upgrading Ember, and one day adding features.  
+Generators almost never have a 'migration mode' to take an existing project and upgrade it to the new version.  The last independent project I worked on, I ended up spending an hour or two every time I had a chance to sit down with it just upgrading Ember, generating a new project with it, diffing it against my code, and figuring out how to make the same changes. Only then could I go about fixing regressions, backward-incompatible changes. This was a serious damper on my motivation.
 
 A generator doesn't know how to modify an existing project.  It only knows how to make a blank one.  So you make an old project, a new project, see what changed, and then add that code to your project, fix bugs, and commit.  Every upgrade is a three-way merge done by hand.
 
