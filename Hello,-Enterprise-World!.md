@@ -6,7 +6,7 @@ This project attempts to answer this problem by sharing code *directly*, instead
 
 Hence, Hello (Enterprise) World.
 
-These are blank web application projects, configured for microservice tracing, stats collection, log aggregation, containerization, and whatever else the contributors feel are operational requirements that can be expressed in a way that is common to us all.
+These are blank web application projects, in NodeJS first, Elixir eventually, configured for microservice tracing, stats collection, log aggregation, containerization, and whatever else the contributors feel are operational requirements that can be expressed in a way that is common to us all.
 
 ## See Also
 
