@@ -9,7 +9,18 @@ Things we assume are handled elsewhere:
  * access logs - Every HTTP proxy and load balancer can do this, most can do it better and with higher accuracy
  * log collection - we just need to make good logs, let someone else manage them
  * fatal errors - we assume health check and auto-restart logic are provided. If we crash, we crash.
- * Parallelism - we are not going to try to figure out how to fire up n copies of Express, disambiguate the logs, and figure out how to report health when 2 of our 9 instances are hung. Orchestration is external.
+ * Parallelism, restarts - **Orchestration is external.** We will not solve this problem, and only basic efforts will be made to ensure that the code does not obstruct people from doing it themselves.
+ * Stream compression - a load balancer on loopback has more and better options for compressing replies
+ * Bot detection or mitigation - enjoy your tarpits on your own time
+ * Caching - cache headers, perhaps. Cache management is for dedicated tools
+
+Things we are not particularly interested in at this time:
+ * authentication and authorization - save, perhaps, SSO integration
+
+Things that are likely "A Bridge Too Far"
+ * internationalization - i18n concepts trigger Dunning-Kruger in most people. We are sympathetic, but wary.
+
+Everything else is up for consideration, but know that some requirements will be fulfilled by running a separate subproject, and even then the combinatorics could prove challenging.
 
 ## Concerns
 These are the things we want to be aware of:
