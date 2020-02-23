@@ -9,7 +9,7 @@ An Express application, configured for production.
 * handle unhandled errors and promises
 * shut down on SIGINT
 * health endpoint
-* **do not make the repeat the configuration once per file** - this is how information gets lost
+* **do not make the user repeat configuration per file** - this is how information gets lost
 * leave space for subprojects to add other tools (eg, handlebars, sass/less)
 
 ## Assumptions
