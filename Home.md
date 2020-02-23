@@ -9,6 +9,6 @@ Hence, Hello (Enterprise) World.
 These are blank web application projects, in NodeJS first, Elixir eventually, configured for microservice tracing, stats collection, log aggregation, containerization, and whatever else the contributors feel are operational requirements that can be expressed in a way that is common to us all.
 
 ## See Also
-* [HEW for Express](https://github.com/cobblers-children/hew-express/wiki/HEW-for-Express)
+* [HEW Requirements](https://github.com/cobblers-children/hew-express/wiki/HEW-general-requirements)
 * [What if we just reused code?](https://innerjason.wordpress.com/2020/02/22/what-if-we-just-reused-code/)
 * [I make highly scalable Hello World Apps for a Living](https://www.youtube.com/watch?v=0C7J7hFv_pk)
