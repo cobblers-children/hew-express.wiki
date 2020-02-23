@@ -13,14 +13,16 @@ Things we assume are handled elsewhere:
  * Stream compression - a load balancer on loopback has more and better options for compressing replies
  * Bot detection or mitigation - enjoy your tarpits on your own time
  * Caching - cache headers, perhaps. Cache management is for dedicated tools
+ * session affinity - Please don't. But if you must, we are not going to help you load that footgun
 
 Things we are not particularly interested in at this time:
  * authentication and authorization - save, perhaps, SSO integration
+ * Server-side Rendering for Single Page Apps
 
 Things that are likely "A Bridge Too Far"
  * internationalization - i18n concepts trigger Dunning-Kruger in most people. We are sympathetic, but wary.
 
-Everything else is up for consideration, but know that some requirements will be fulfilled by running a separate subproject, and even then the combinatorics could prove challenging.
+Everything else is up for consideration, but know that some requirements will be fulfilled by running a separate sub-project, and even then the combinatorics could prove challenging.
 
 ## Concerns
 These are the things we want to be aware of:
