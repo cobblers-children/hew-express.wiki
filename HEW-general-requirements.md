@@ -27,9 +27,9 @@ For that reason, I'm going to recommend against tracking project changes and doc
 
 ### Global defaults
 
-This is a project about avoiding people having to write the same code over and over. If we insist on further boilerplate from the user, then we have not succeeded. 
+This is a project about avoiding people having to write the same code over and over. If we insist on further boilerplate from the user, then we have not succeeded. Do not create a template file that has to be copied every time someone wants to implement a feature, add a page, create a test. They cannot merge such solutions from upstream. 
 
-Do not create a template file that has to be copied every time someone wants to implement a feature, add a page, create a test. Wherever possible, _make the setting once at startup, and make it stick_. This may affect library selection. For instance, this has already eliminated most of the available logging frameworks from consideration in hew-express, because they most require configuration on use, rather than configuration on load. This author wonders if in fact these logging frameworks were ever intended for anything larger than small systems, based on the amount of boilerplate they require for anything beyond rudimentary or pre-production use.
+Wherever possible, _make the setting once at startup, and make it stick_. This may affect library selection. For instance, this has already eliminated most of the available logging frameworks from consideration in hew-express, because they most require configuration on use, rather than configuration on load. This author wonders if in fact these logging frameworks were ever intended for anything larger than small systems, based on the amount of boilerplate they require for anything beyond rudimentary or pre-production use.
 
 ### Permanence, and dogfooding
 
