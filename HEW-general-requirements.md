@@ -23,7 +23,13 @@ Anyone using this code will pull from upstream from time to time. They need to u
 
 Do not use one commit to achieve two things. And as much as possible, put all of the changes in one place. Everyone who uses this project is going to immediately start inserting large blocks of code into the middle of it. Think about the contents of the file from the use-cases of the user, not the author. This may mean that some code for special purposes should be in a separate file. Once the user has avoided the initial namespace collision, there is nothing more for them to do.
 
-For that reason, I'm going to recommend against tracking project changes and documentation in the README. Any user will block-delete that code and put their own documentation in there, which means every subsequent update will have to be resolved manually. For this reason, this project will most likely rely heavily on the wiki.
+For that reason, I'm going to recommend against tracking project changes and documentation in the README. Any user will block-delete that code and put their own documentation in there, which means every subsequent update will have to be resolved manually. Instead, this project will most likely rely heavily on this wiki. This concern is also creating some questions about how to best handle testing.
+
+### Global defaults
+
+This is a project about avoiding people having to write the same code over and over. If we insist on further boilerplate from the user, then we have not succeeded. 
+
+Do not create a template file that has to be copied every time someone wants to implement a feature, add a page, create a test. Wherever possible, _make the setting once at startup, and make it stick_. This may affect library selection. For instance, this has already eliminated most of the available logging frameworks from consideration in hew-express, because they most require configuration on use, rather than configuration on load. This author wonders if in fact these logging frameworks were ever intended for anything larger than small systems, based on the amount of boilerplate they require for anything beyond rudimentary or pre-production use.
 
 ### Permanence, and dogfooding
 
