@@ -1,6 +1,6 @@
 ## Production Boilerplate for Webapps
 
-Services that go into production are often expected to fulfill a list of operational requirements that are common in your company or industry, but are almost never provided by your tools. Every time we start a new project, no matter how unrelated it is to the last, we have to implement these features all over again.
+Services that go into production are often expected to fulfill a list of operational requirements that are common in your company or industry, but are almost never provided by your tools. Every time we start a new project, no matter how closely related it is to the last, we have to implement these features again, from scratch.
 
 This project attempts to answer this problem by sharing code *directly*, instead of through a generator, a library, or a framework. You just fork the code, and start implementing your customer features on top of it.
 
