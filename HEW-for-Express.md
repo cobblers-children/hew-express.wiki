@@ -1,14 +1,18 @@
-## Production Boilerplate for Webapps
+# hew-express
+An Express application, configured for production.
 
-Services that go into production are often expected to fulfill a list of operational requirements that are common in your company or industry, but are almost never provided by your tools. Every time we start a new project, no matter how closely related it is to the last, we have to implement these features again, from scratch.
+## Requirements
+* disable permissive Express settings
+* log only in json format to simplify log analysis
+* add correlation ID to all logs
+* add correlation ID to all outbound requests
+* handle unhandled errors and promises
+* shut down on SIGINT
+* health endpoint
+* **do not make the user repeat configuration per file** - this is how information gets lost
+* leave space for subprojects to add other tools (eg, handlebars, sass/less)
 
-This project attempts to answer this problem by sharing code *directly*, instead of through a generator, a library, or a framework. You just fork the code, and start implementing your customer features on top of it.
+## Assumptions
+Most likely, this app will be run inside of a docker container, and we will be logging to stdout and stderr. Almost all of the log messages will be in the same format, except the access logs. 
 
-Hence, Hello (Enterprise) World.
-
-These are blank web application projects, in NodeJS first, Elixir eventually, configured for microservice tracing, stats collection, log aggregation, containerization, and whatever else the contributors feel are operational requirements that can be expressed in a way that is common to us all.
-
-## See Also
-
-* [What if we just reused code?](https://innerjason.wordpress.com/2020/02/22/what-if-we-just-reused-code/)
-* [I make highly scalable Hello World Apps for a Living](https://www.youtube.com/watch?v=0C7J7hFv_pk)
+But these servers will never be exposed directly to the internet. If we let the load balancer be responsible for access logs, we avoid double logging, the timing is a little more accurate (async code in Nodejs can result in some jitter), and we don't have to figure out how to segregate the combined logging later on. 
